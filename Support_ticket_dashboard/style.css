@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+}
+
+header {
+    background-color: #115750;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    padding: 30px;
+}
+
+#ticket-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+#ticket-container > div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e0e4eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+#ticket-container h2 {
+    color: #035a5e;
+    margin-bottom: 15px;
+}
+
+#ticket-container p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Common badge styling */
+.priority,
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Priority colors */
+.priority.high {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.priority.medium {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+
+.priority.low {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* Status colors */
+.status.open {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.status.in-progress {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status.resolved {
+    background-color: #dcfce7;
+    color: #15803d;
+}
